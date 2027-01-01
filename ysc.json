@@ -359,16 +359,6 @@
       "ext": "AppV7Xhr"
     },
     {
-      "name": "💎┃花卷┃4 K",
-      "key": "PanHj",
-      "type": 3,
-      "api": "csp_PanHjAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "PanHj"
-    },
-    {
       "name": "💎┃多多┃4 K",
       "key": "ddWobg",
       "type": 3,
