@@ -359,6 +359,16 @@
       "ext": "AppV7Xhr"
     },
     {
+      "name": "💎┃花卷┃4 K",
+      "key": "PanHj",
+      "type": 3,
+      "api": "csp_PanHjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "PanHj"
+    },
+    {
       "name": "💎┃多多┃4 K",
       "key": "ddWobg",
       "type": 3,
@@ -1018,6 +1028,24 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0
+    },
+    {
+      "name": "🔍┃飞鱼┃盘搜",
+      "key": "PSfish",
+      "type": 3,
+      "api": "csp_PSfishAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "🔍┃觅寻┃盘搜",
+      "key": "PSdju",
+      "type": 3,
+      "api": "csp_PSdjuAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
     },
     {
       "name": "🛴┃推送┃播放",

@@ -21,10 +21,10 @@ AIGC:
 
 ```
 .
-├── tvbox_api_v11.json           # 不带网盘版（85 个站点）
-├── tvbox_api_v11_netdisk.json   # 带网盘版（88 个站点）
-├── ysc.json                     # 同不带网盘版（85 个站点）
-├── yingshicang.json             # 同不带网盘版（85 个站点）
+├── tvbox_api_v11.json           # 完整版（88 个站点，含全部网盘资源）
+├── tvbox_api_v11_netdisk.json   # 同 tvbox_api_v11.json（88 个站点）
+├── ysc.json                     # 同 tvbox_api_v11.json（88 个站点）
+├── yingshicang.json             # 同 tvbox_api_v11.json（88 个站点）
 ├── woshinidie_v11.jar           # 本地化 spider 壳（内置 payload，无需二次联网）
 ├── assets/logo.gif
 ├── lives/                       # 6 个直播源
@@ -44,24 +44,12 @@ https://raw.githubusercontent.com/<用户名>/<仓库名>/main/tvbox_api_v11.jso
 JSON 内所有资源均为相对路径（`./woshinidie_v11.jar`、`./lives/...`、`./data/...`），
 TVBox 会基于配置地址自动解析，仓库改名或换分支无需改 JSON。
 
-## 两个版本的差别
+## 站点说明
 
-判定依据：反编译 JAR 的 classes.dex，取出全部 `csp_*Amns` 类，按类名识别网盘类（`My115`、`My123`、`MyBaidu`、`MyQuark`、`MyTianyi`、`MyUc`、`Myali`、`MyGuangya`、`MyLocal`、`Panku`、`Panl`、`Panta`、`PanHj`、`PSrb`、`PSfish`、`PSdju`），再与 JSON 的 `sites` 逐条比对。
+四个 JSON 内容完全一致，均为原接口的完整 88 个站点，未删除任何站点或网盘资源。
+其中网盘相关站点 3 个：`PanHj`（💎 花卷 4K）、`PSfish`（🔍 飞鱼 盘搜）、`PSdju`（🔍 觅寻 盘搜）。
 
-| 文件 | 站点数 | 网盘相关站点 |
-|---|---|---|
-| tvbox_api_v11.json / ysc.json / yingshicang.json | 85 | 无 |
-| tvbox_api_v11_netdisk.json | 88 | 保留全部 |
-
-不带网盘版删除的 3 个站点：
-
-| key | 名称 | 对应类 |
-|---|---|---|
-| PanHj | 💎 花卷 4K | PanHjAmns（网盘类） |
-| PSfish | 🔍 飞鱼 盘搜 | PSfishAmns（网盘搜索） |
-| PSdju | 🔍 觅寻 盘搜 | PSdjuAmns（网盘搜索） |
-
-JAR 内另有 9 个网盘类（My115、My123、MyBaidu、MyQuark、MyTianyi、MyUc、Myali、MyGuangya、MyLocal）未被 JSON 直接引用，由「⚙️ 配置中心」「📂 资源中心」在运行时按需加载。若要求彻底无网盘，需再删除 `key` 为 `MyConfig`、`MyAll`、`push_agent` 的三项。
+JAR 内另有 9 个网盘类（My115、My123、MyBaidu、MyQuark、MyTianyi、MyUc、Myali、MyGuangya、MyLocal）未被 JSON 直接引用，由「⚙️ 配置中心」「📂 资源中心」在运行时按需加载。
 
 ## 说明
 
