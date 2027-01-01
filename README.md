@@ -21,8 +21,8 @@ AIGC:
 
 ```
 .
-├── tvbox_api_v11.json           # 不带网盘版（87 个站点）
-├── tvbox_api_v11_netdisk.json   # 带网盘版（88 个站点，含 123 4K）
+├── tvbox_api_v11.json           # 不带网盘版（86 个站点，已移除网盘搜索）
+├── tvbox_api_v11_netdisk.json   # 带网盘版（88 个站点，含飞鱼盘搜、觅寻盘搜）
 ├── woshinidie_v11.jar           # 本地化 spider 壳（内置 payload，无需二次联网）
 ├── assets/logo.gif
 ├── lives/                       # 6 个直播源
@@ -41,6 +41,15 @@ https://raw.githubusercontent.com/<用户名>/<仓库名>/main/tvbox_api_v11.jso
 
 JSON 内所有资源均为相对路径（`./woshinidie_v11.jar`、`./lives/...`、`./data/...`），
 TVBox 会基于配置地址自动解析，仓库改名或换分支无需改 JSON。
+
+## 两个版本的差别
+
+| 文件 | 站点数 | 网盘相关站点 |
+|---|---|---|
+| tvbox_api_v11.json | 86 | 无（已删除 🔍飞鱼 盘搜、🔍觅寻 盘搜） |
+| tvbox_api_v11_netdisk.json | 88 | 保留上述两个盘搜 |
+
+如需连“🛴 推送播放”一起去掉（该入口用于把网盘链接推到电视播放），删除 `sites` 中 `key` 为 `push_agent` 的一项即可。
 
 ## 说明
 
